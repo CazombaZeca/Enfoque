@@ -50,7 +50,7 @@ nav a:hover{
 /* HERO */
 
 .hero-servicos{
-    background: linear-gradient(to bottom,rgba(2, 26, 77, 0.897)), url(../img/fundo02.jpg);
+    background: linear-gradient(to bottom,rgba(2, 26, 77, 0.897)), url(../img/fundo02.webp);
     background-size:cover;
     background-position:bottom;
     background-attachment:fixed;
@@ -117,7 +117,7 @@ nav a:hover{
     inset:0;
 
     background:
-    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/fundoservico.jpg);
+    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/fundoservico.webp);
     z-index:1;
 }
 .site::before{
@@ -127,7 +127,7 @@ nav a:hover{
     inset:0;
 
     background:
-    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/site.jpg);
+    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/site.webp);
     background-size:cover;
     background-position:center;
     background-attachment:fixed;
@@ -140,7 +140,7 @@ nav a:hover{
     inset:0;
 
     background:
-    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/legalizacao.jpg);
+    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/legalizacao.webp);
     background-size:cover;
     background-position:center;
     background-attachment:fixed;
@@ -153,7 +153,7 @@ nav a:hover{
     inset:0;
 
     background:
-    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/marketing.jpg);
+    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/marketing.webp);
     background-size:cover;
     background-position:center;
     background-attachment:fixed;
@@ -166,7 +166,7 @@ nav a:hover{
     inset:0;
 
     background:
-    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/design.jpg);
+    linear-gradient(to bottom,rgb(2, 26, 77,0.9),rgba(2, 26, 77, 0.8)), url(../img/design.webp);
     background-size:cover;
     background-position:center;
     background-attachment:fixed;
