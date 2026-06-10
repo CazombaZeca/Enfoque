@@ -1,0 +1,1 @@
+<?php session_start(); ?><h1>Dashboard Admin</h1>

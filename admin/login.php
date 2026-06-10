@@ -1,0 +1,1 @@
+<?php session_start(); ?><form method='post'><input placeholder='Utilizador'><input type='password'></form>
